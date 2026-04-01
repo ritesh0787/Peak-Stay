@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PeakStay - Discover Nepal's beauty with our premium travel and hotel booking services.">
+    <meta name="keywords" content="Nepal, tourism, travel, hotels, booking, PeakStay, Himalayas, trekking">
+    <title>PeakStay - Nepal Tourism & Travel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">🏔️</span>
+                <span class="logo-text">PeakStay</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Experience Nepal</h1>
+            <p class="hero-subtitle">Discover the Himalayas | Book Hotels & Tours | Create Memories</p>
+            <a href="#packages" class="btn btn-primary">Explore Packages</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Welcome to PeakStay</h2>
+                <p class="section-subtitle">Your Gateway to Nepal's Natural Wonders</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">🗺️</div>
+                    <h3>Local Expertise</h3>
+                    <p>We are Nepali locals who know every hidden gem and best viewpoint in the country.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🏨</div>
+                    <h3>Premium Hotels</h3>
+                    <p>Carefully selected accommodations from budget-friendly to luxury mountain resorts.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🎒</div>
+                    <h3>Custom Tours</h3>
+                    <p>Tailored itineraries for trekking, cultural tours, adventure sports, and spiritual journeys.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">🛡️</div>
+                    <h3>Safe & Reliable</h3>
+                    <p>24/7 customer support, licensed guides, and safety-first approach to all adventures.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section class="destinations" id="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Destinations</h2>
+                <p class="section-subtitle">Explore Nepal's Most Beautiful Places</p>
+            </div>
+            <div class="destinations-grid">
+                <div class="destination-card" data-aos="fade-up">
+                    <div class="destination-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="destination-badge">Most Popular</span>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Everest Base Camp</h3>
+                        <p>Experience the legendary trek to the roof of the world</p>
+                        <div class="destination-meta">
+                            <span class="meta-item">📍 Solukhumbu</span>
+                            <span class="meta-item">⏱️ 12-14 days</span>
+                        </div>
+                        <span class="price">From $1,200</span>
+                    </div>
+                </div>
+                <div class="destination-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="destination-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="destination-badge">Adventure</span>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Pokhara</h3>
+                        <p>Paradise by Phewa Lake with Annapurna mountain views</p>
+                        <div class="destination-meta">
+                            <span class="meta-item">📍 Gandaki</span>
+                            <span class="meta-item">⏱️ 3-5 days</span>
+                        </div>
+                        <span class="price">From $300</span>
+                    </div>
+                </div>
+                <div class="destination-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="destination-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="destination-badge">Cultural</span>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Kathmandu Valley</h3>
+                        <p>Ancient temples, palaces, and UNESCO World Heritage Sites</p>
+                        <div class="destination-meta">
+                            <span class="meta-item">📍 Kathmandu</span>
+                            <span class="meta-item">⏱️ 2-3 days</span>
+                        </div>
+                        <span class="price">From $150</span>
+                    </div>
+                </div>
+                <div class="destination-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="destination-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <span class="destination-badge">Wildlife</span>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Chitwan National Park</h3>
+                        <p>Safari adventures with rhinos, tigers, and exotic birds</p>
+                        <div class="destination-meta">
+                            <span class="meta-item">📍 Chitwan</span>
+                            <span class="meta-item">⏱️ 2-4 days</span>
+                        </div>
+                        <span class="price">From $250</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Everything You Need for an Unforgettable Nepal Experience</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3>Hotel Booking</h3>
+                    <p>Reservations at the best hotels, lodges, and tea houses across Nepal with special rates.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>Transportation</h3>
+                    <p>Private vehicles, domestic flights, and reliable airport transfers anywhere in Nepal.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Trekking Packages</h3>
+                    <p>Guided treks with experienced sherpas, permits, camping gear, and porter services.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Cultural Tours</h3>
+                    <p>Guided city tours, temple visits, festivals, and authentic cultural experiences.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏂</div>
+                    <h3>Adventure Sports</h3>
+                    <p>Paragliding, bungee jumping, mountain biking, white water rafting, and more.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📋</div>
+                    <h3>Visa Assistance</h3>
+                    <p>Help with tourist visas, trekking permits, and all necessary documentation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages" id="packages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Packages</h2>
+                <p class="section-subtitle">Curated Experiences at Unbeatable Prices</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <div class="package-tag">Budget Friendly</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Kathmandu & Nagarkot</h3>
+                        <p>3 nights, 4 days cultural tour including UNESCO sites and sunrise views.</p>
+                        <ul class="package-features">
+                            <li>✓ Airport transfers</li>
+                            <li>✓ 3-star hotel accommodation</li>
+                            <li>✓ City tours & guide</li>
+                            <li>✓ Daily breakfast</li>
+                        </ul>
+                        <div class="package-footer">
+                            <span class="package-price">$299</span>
+                            <button class="btn btn-outline" onclick="openBooking('Kathmandu & Nagarkot')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="package-card featured">
+                    <div class="package-badge">Best Value</div>
+                    <div class="package-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="package-tag">Popular</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Pokhara & Peace Temple</h3>
+                        <p>4 nights, 5 days including Phewa Lake, mountain views, and adventure activities.</p>
+                        <ul class="package-features">
+                            <li>✓ Lakeside hotel stay</li>
+                            <li>✓ Sarangkot sunrise trip</li>
+                            <li>✓ Peace Temple visit</li>
+                            <li>✓ Boating & caves tour</li>
+                            <li>✓ English-speaking guide</li>
+                        </ul>
+                        <div class="package-footer">
+                            <span class="package-price">$499</span>
+                            <button class="btn btn-primary" onclick="openBooking('Pokhara & Peace Temple')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="package-tag">Adventure</div>
+                    </div>
+                    <div class="package-content">
+                        <h3>Chitwan Safari</h3>
+                        <p>2 nights, 3 days wildlife adventure in Nepal's premier national park.</p>
+                        <ul class="package-features">
+                            <li>✓ Jungle safari</li>
+                            <li>✓ Elephant ride</li>
+                            <li>✓ Canoeing</li>
+                            <li>✓ Tharu cultural show</li>
+                            <li>✓ All meals included</li>
+                        </ul>
+                        <div class="package-footer">
+                            <span class="package-price">$349</span>
+                            <button class="btn btn-outline" onclick="openBooking('Chitwan Safari')">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Travelers Say</h2>
+                <p class="section-subtitle">Real Experiences from Real Guests</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"An absolutely unforgettable experience! The team at PeakStay made my Everest Base Camp trek smooth and safe. Can't wait to return."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JS</div>
+                        <div class="author-info">
+                            <strong>John Smith</strong>
+                            <span>USA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Everything was perfectly organized. From the moment I landed, PeakStay took care of everything. The cultural tour was enlightening and the hotels were excellent."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ES</div>
+                        <div class="author-info">
+                            <strong>Emma Schmidt</strong>
+                            <span>Germany</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Best travel agency in Nepal! The Pokhara package was incredible. The guides were knowledgeable and friendly. Highly recommend for anyone visiting Nepal."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div class="author-info">
+                            <strong>Rahul Kumar</strong>
+                            <span>India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="contact-description">Ready to start your Nepal adventure? Contact us for bookings, custom itineraries, or any questions.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>Address</strong>
+                                <p>Thamel, Kathmandu, Nepal</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+977 1 44XXXXX</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <div>
+                                <strong>Email</strong>
+                                <p>info@peakstay.com.np</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🕐</span>
+                            <div>
+                                <strong>Office Hours</strong>
+                                <p>Sun - Fri: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required placeholder="Your full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+1 234 567 8900">
+                            </div>
+                            <div class="form-group">
+                                <label for="country">Country *</label>
+                                <input type="text" id="country" name="country" required placeholder="Your country">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="package">Interested Package</label>
+                            <select id="package" name="package">
+                                <option value="">Select a package</option>
+                                <option value="Kathmandu & Nagarkot">Kathmandu & Nagarkot</option>
+                                <option value="Pokhara & Peace Temple">Pokhara & Peace Temple</option>
+                                <option value="Chitwan Safari">Chitwan Safari</option>
+                                <option value="Everest Base Camp">Everest Base Camp</option>
+                                <option value="Custom Package">Custom Package</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your travel plans, dates, group size, and any special requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="logo">
+                        <span class="logo-icon">🏔️</span>
+                        <span class="logo-text">PeakStay</span>
+                    </div>
+                    <p class="footer-about">Your trusted partner for exploring the majestic beauty of Nepal. We create unforgettable experiences with safety, comfort, and authentic Nepali hospitality.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Hotel Booking</a></li>
+                        <li><a href="#">Trekking Packages</a></li>
+                        <li><a href="#">Adventure Sports</a></li>
+                        <li><a href="#">Cultural Tours</a></li>
+                        <li><a href="#">Car Rental</a></li>
+                        <li><a href="#">Visa Assistance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 PeakStay. All rights reserved. | Nepal Tourism Company</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2 class="modal-title">Book Your Package</h2>
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name *</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+                <div class="form-group">
+                    <label for="bookingEmail">Email *</label>
+                    <input type="email" id="bookingEmail" name="bookingEmail" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="travelers">Number of Travelers *</label>
+                        <input type="number" id="travelers" name="travelers" min="1" value="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="packageName">Package *</label>
+                        <input type="text" id="packageName" name="packageName" readonly>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="arrivalDate">Arrival Date *</label>
+                        <input type="date" id="arrivalDate" name="arrivalDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="departureDate">Departure Date *</label>
+                        <input type="date" id="departureDate" name="departureDate" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="specialRequests">Special Requests</label>
+                    <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Any special requirements, dietary restrictions, accessibility needs, etc."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Request Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
